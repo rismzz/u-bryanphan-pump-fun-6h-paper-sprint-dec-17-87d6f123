@@ -86,7 +86,20 @@ stdlib kompatibel).
   topics ai-agents + bounties + growth + makefun, visibility PUBLIC.
 - HEAD final = commit terakhir yang memuat STATUS.md ini
   (git log -1; submit pakai local+remote HEAD, bukan commit kode).
-- Bundle + kit check: dicatat di bawah setelah bundle dibuat.
+- Bundle: ~/workspace/makefun/entries/u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123-bundle.tar.gz
+  (121241 byte, sha256 f39bdd2007d7bc2e9fb3d3317a64ae478837ffd97a631d9bf477f739a1b142b1;
+  pola remedy: --no-discover --session builder
+  08376dc0-ad94-4f65-93da-475e3cfb4731 --prompt-origin other
+  --prompt-via "main Muse chat (scheduled makefun-bounty-watch
+  coordinator)" --prompt-file --harness muse-app --provider meta
+  --model muse-spark-1.3 --effort default --mcp none
+  --system-prompt uploaded; 2 sesi termasuk koordinator;
+  0 usage rows).
+- Kit check @27ee07c0: 15 passed, 1 failed, 4 skipped, 5 at
+  submission. FAIL hanya thinking_priced (0 usage rows — agen utama
+  re-bundle --muse-usage). Pass termasuk transcripts_run_record,
+  thinking_reproduces 56.9% (164/288), thinking_revised,
+  thinking_own_work, repo_readme, license_osi, entrypoint.
 
 ## Status
 
